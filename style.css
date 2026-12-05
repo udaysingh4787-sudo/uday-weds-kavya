@@ -832,3 +832,91 @@ img {
     transform: none;
   }
 }
+
+/* FIX: Remove HTML text already printed inside invitation images */
+
+.hero-content,
+.family-copy,
+.event-info,
+.venue-copy {
+  display: none !important;
+}
+
+/* Let image sections use the full available width */
+.family-section {
+  display: block !important;
+}
+
+.section-image {
+  width: 100%;
+  margin: 0;
+}
+
+.section-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.event-card,
+.event-card.reverse {
+  display: block !important;
+  margin: 28px auto;
+  background: transparent;
+  box-shadow: none;
+}
+
+.event-art {
+  width: 100%;
+  position: relative;
+}
+
+.event-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+
+.event-number {
+  display: none !important;
+}
+
+/* Keep image artwork unobstructed */
+.hero-art,
+.garden-section,
+.venue-section {
+  position: relative;
+}
+
+.hero-art img,
+.garden-section > img,
+.venue-section > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Mobile layout */
+@media (max-width: 700px) {
+  .hero {
+    min-height: auto !important;
+    display: block;
+  }
+
+  .hero-art {
+    width: 100%;
+  }
+
+  .family-section {
+    padding: 0 !important;
+  }
+
+  .events-section {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
